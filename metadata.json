@@ -1,0 +1,8 @@
+{
+  "name": "AdsSignal",
+  "description": "AI-powered Amazon.in advertising intelligence platform helping independent sellers identify wasted spend, uncover growth terms, and optimize Sponsored Products campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
